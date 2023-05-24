@@ -3,6 +3,7 @@
 ### Completed Features
 - Basic UI
 - Basic Functions (Objectives, Maps and Portals Creation, Adding Monsters)
+- Clear Button (For Cleaning already done script)
 
 ### In Progress
 - Add Monsters, NPCs with all options (NPCs missing and not all are added)
